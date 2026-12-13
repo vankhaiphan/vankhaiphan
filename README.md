@@ -17,10 +17,10 @@ Backend engineer in Marseille, France. I build **event-driven services** and **A
 
 ### Stack
 
-**Languages:** Java · TypeScript · Python · SQL · C++
-**Backend & messaging:** Spring (MVC, Security, Kafka) · Node.js · Apache Kafka · RabbitMQ · MQTT · PostgreSQL · MongoDB
-**DevOps:** Docker · Kubernetes (Rancher) · Jenkins · GitHub · Prometheus
-**AI tooling:** Claude Code · LangChain · RAG · MCP · coding agents
+- **Languages:** Java · TypeScript · Python · SQL · C++
+- **Backend & messaging:** Spring (MVC, Security, Kafka) · Node.js · Apache Kafka · RabbitMQ · MQTT · PostgreSQL · MongoDB
+- **DevOps:** Docker · Kubernetes (Rancher) · Jenkins · GitHub · Prometheus
+- **AI tooling:** Claude Code · LangChain · RAG · MCP · coding agents
 
 ### Contact
 
