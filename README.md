@@ -10,7 +10,8 @@ Backend engineer in Marseille, France. I build **event-driven services** and **A
 
 | Project | What it is | Stack |
 |---|---|---|
-| [hotel-risk-monitoring-agent](https://github.com/vankhaiphan/hotel-risk-monitoring-agent) | AI agent that scans news and alerts, classifies risk events near hotels, and alerts revenue managers | Python, LLM |
+| [phantoc](https://github.com/vankhaiphan/phantoc) | Family genealogy archive ([live](https://phantoc.vercel.app)) with a Vietnamese kinship-term engine, D3 family tree and Postgres row-level security | Next.js, Supabase, D3 |
+| [hotel-risk-monitoring-agent](https://github.com/vankhaiphan/hotel-risk-monitoring-agent) | Daily monitor that scans news feeds and weather alerts, flags high-risk events within 10 km of each hotel, and emails revenue managers | Python, OpenWeatherMap |
 | [instagram-snapshot](https://github.com/vankhaiphan/instagram-snapshot) | Local-only browser extension that tracks follower changes over time, and saves nothing rather than show wrong data | TypeScript, Vue, IndexedDB |
 | [daily-engineering](https://github.com/vankhaiphan/daily-engineering) | Mobile-first learning app for commute study: engineering articles turned into lessons with interactive visuals, in VI / EN / FR | Next.js, TypeScript, Vitest |
 | [node-kafka-producer-consumer](https://github.com/vankhaiphan/node-kafka-producer-consumer) | Kafka producer/consumer playground with Docker | Node.js, Kafka |
